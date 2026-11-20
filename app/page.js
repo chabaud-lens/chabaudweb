@@ -301,9 +301,9 @@ export default function Home() {
                 <BrandLogo name="mail" className="w-5 h-5 flex-shrink-0" />
                 wendelledgar@gmail.com
               </a>
-              <a href="https://wa.me/34688999069" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-lg font-medium text-neutral-900 hover:text-neutral-800 transition-colors" style={{ fontWeight: 400 }}>
+              <a href="https://wa.me/34000000000" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 text-lg font-medium text-neutral-900 hover:text-neutral-800 transition-colors" style={{ fontWeight: 400 }}>
                 <BrandLogo name="whatsapp" className="w-5 h-5 flex-shrink-0" />
-                +34 688 999 069
+                +34 000 000 000
               </a>
             </div>
 
