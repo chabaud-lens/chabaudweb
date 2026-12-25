@@ -97,3 +97,8 @@ body {
 .nav-link:hover::after {
   width: 100%;
 }
+
+/* Al final a propósito: las utilidades deben tener prioridad sobre las reglas de arriba. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

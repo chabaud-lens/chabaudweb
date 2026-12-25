@@ -15,7 +15,6 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;700&display=swap"
           rel="stylesheet"
         />
-        <script src="https://cdn.tailwindcss.com/3.4.17"></script>
       </head>
       <body>{children}</body>
     </html>
